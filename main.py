@@ -1,9 +1,9 @@
 from pathlib import Path
 
 line = (
-    "It works on my machine because in March I quietly set "
-    "UNDOCUMENTED_FLAG=please and told no one; production discovered "
-    "this at 9:03, live, with the CEO watching."
+    "It works on my machine because two bugs cancel out locally; "
+    "production fixed one, so the other is now load-bearing and we "
+    "defend it in code review."
 )
 
 output = Path("/output/entry.txt")
